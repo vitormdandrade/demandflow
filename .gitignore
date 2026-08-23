@@ -41,3 +41,7 @@ yarn-error.log*
 next-env.d.ts
 .env*.local
 STRIPE_SECRET_KEY
+
+# local env files
+.env.vercel*
+.env*.vercel*
