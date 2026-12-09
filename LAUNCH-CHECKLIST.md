@@ -14,7 +14,7 @@
 
 ## 🔄 Phase 1 — In Progress (11 tasks in Notion)
 
-### Human (Vitor)
+### Human (owner)
 | Task | Priority |
 |---|---|
 | P1-H001 — Create Google Ads account + campaign ($20/day) | 🟡 Média | ⏳ Deferred → Wed Jul 1 |
